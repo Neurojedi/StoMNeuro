@@ -1,6 +1,6 @@
-import numpy as np
+import numpy as npw
 
-### The methods here are seperated because they were directly adapted from the original implementation. 
+### The methods here are seperated because they were directly adapted from the original implementation.  https://github.com/EPFL-LCN/neuLVM/tree/main
 
 def firing_intensity(vmem, theta):
     rate = np.exp(vmem - theta)
